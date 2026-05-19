@@ -10,7 +10,7 @@ public class AuthResponse {
     @SerializedName("token")
     private String token;
 
-    @SerializedName("_id")
+    @SerializedName("_id") // ② Le serveur dit "_id" mais Java dit "id"
     private String id;
 
     @SerializedName("username")
