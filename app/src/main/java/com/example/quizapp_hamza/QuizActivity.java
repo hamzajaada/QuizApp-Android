@@ -27,8 +27,6 @@ public class QuizActivity extends AppCompatActivity {
     private TextView tvQuestionNum, tvTimer, tvQuestionText, tvScore;
     private Button bOpt1, bOpt2, bOpt3, bOpt4;
     private ProgressBar progressQuiz;
-
-
     private List<Question> questions = new ArrayList<>();
     private int currentQuestionIndex = 0;
     private int score = 0;
